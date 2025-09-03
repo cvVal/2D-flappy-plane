@@ -5,6 +5,8 @@ public class PlayerController : MonoBehaviour
     Rigidbody2D rb;
     [SerializeField] private float m_thrust = 5f;
 
+    [SerializeField] private GameManager m_gameManager;
+
     private float m_coolDown = 0.2f;
     private float m_counter = 0f;
 
@@ -36,7 +38,15 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Spike") || collision.gameObject.CompareTag("Ground"))
         {
-            Time.timeScale = 0f;
+            m_gameManager.GameOver();
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("ScoreZone"))
+        {
+            m_gameManager.AddPoints();
         }
     }
 }
