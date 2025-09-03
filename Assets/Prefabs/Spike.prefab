@@ -340,6 +340,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4876635197714351921}
   - component: {fileID: 7505548016883324711}
+  - component: {fileID: -2119104467180777006}
   m_Layer: 0
   m_Name: Spike
   m_TagString: Untagged
@@ -376,6 +377,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb0a85bb0d1a4babbe57430e06e5352, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_speed: 2
   m_height: 2.5
   m_destroyTime: 11
+--- !u!114 &-2119104467180777006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7295809814697802439}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92e7667102bac4496b1791d8745eb5c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_speed: 2
