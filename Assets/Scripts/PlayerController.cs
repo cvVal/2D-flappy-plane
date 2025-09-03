@@ -30,6 +30,13 @@ public class PlayerController : MonoBehaviour
             rb.AddForce(Vector2.up * m_thrust, ForceMode2D.Impulse);
             m_counter = 0f;
         }
+    }
 
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Spike") || collision.gameObject.CompareTag("Ground"))
+        {
+            Time.timeScale = 0f;
+        }
     }
 }
